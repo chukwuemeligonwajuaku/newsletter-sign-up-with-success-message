@@ -43,7 +43,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: https://github.com/chukwuemeligonwajuaku/newsletter-sign-up-with-success-message
-- Live Site URL: 
+- Live Site URL: https://chukwuemeligonwajuaku.github.io/newsletter-sign-up-with-success-message/
 
 ## My process
 
