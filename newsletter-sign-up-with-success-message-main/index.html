@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>`
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+</head>
+<body>
+  
+
+  <main class="card" id="card">
+  <picture>
+    <source media="(min-width: 768px)" srcset="./assets/images/illustration-sign-up-desktop.svg">
+    <img class="hero-image" src="./assets/images/illustration-sign-up-mobile.svg" alt="">
+  </picture>
+
+  <!-- Sign-up form start -->
+<section class="signup-section">
+  <h1 class="form-title"> Stay updated! </h1>
+
+ <p class="form-description"> Join 60,000+ product managers receiving monthly updates on: </p>
+<div class="list-item">
+<div> <img class="list-icon" src="./assets/images/icon-list.svg"> </div> <span> Product discovery and building what matters   </span>
+ </div>
+ <div class="list-item">
+ <div><img class="list-icon" src="./assets/images/icon-list.svg"> </div> <span> Measuring to ensure updates are a success </span>
+ </div>
+ <div class="list-item">
+
+ <div><img class="list-icon" src="./assets/images/icon-list.svg"></div> <span> And much more! </span>
+ </div>
+
+  <div class="label-row">
+    <label for="email" class="email-label">Email address</label>
+    <span id="error-message" class="error-message" role="alert"></span>
+  </div>
+  <input type="email" id="email" class="email-input"  placeholder="email@company.com" >
+
+  <button class="subscribe-button">  Subscribe to monthly newsletter </button>
+
+</section>
+  </main>
+  <!-- Sign-up form end -->
+
+  <!-- Success message start -->
+   <div class="success-message hidden" id="success-message">
+   <img class="success-icon" src="./assets/images/icon-success.svg">
+
+ <h1 class="success-title"> Thanks for subscribing! </h1>
+
+<p class="success-description">  A confirmation email has been sent to <span class="email-address" id="user-email">ash@loremcompany.com</span>.
+  Please open it and click the button inside to confirm your subscription. </p>
+
+ <button class="dismiss-button"> Dismiss message </button>
+ </div>
+  <!-- Success message end -->
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Emeligo</a>.
+  </footer>
+  <script defer src="script.js"></script>
+
+</body>
+</html>

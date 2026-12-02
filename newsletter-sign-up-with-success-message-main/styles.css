@@ -1,0 +1,121 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --red: hsl(4, 100%, 67%);
+  --navy: hsl(234, 29%, 20%);
+  --slate: hsl(235, 18%, 26%);
+  --grey: hsl(0, 0%, 58%);
+  --gradient: linear-gradient(90deg, #ff527b, #ff6a3a);
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+  color: var(--navy);
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden { display: none !important; }
+
+/* ---------- Sign-up card (mobile first) ---------- */
+.card { display: flex; flex-direction: column; }
+.hero-image { display: block; width: 100%; }
+
+.signup-section { padding: 2rem 1.5rem 2.5rem; }
+
+.form-title { font-size: 2.25rem; font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem; }
+.form-description { margin-bottom: 1.5rem; line-height: 1.5; }
+
+.list-item { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 0.75rem; line-height: 1.5; }
+.list-item div { margin: 0; }
+.list-icon { display: block; width: 1.25rem; margin-top: 0.15rem; }
+
+.label-row { display: flex; justify-content: space-between; align-items: center; margin: 2rem 0 0.5rem; }
+.email-label { font-size: 0.75rem; font-weight: 700; }
+.error-message { color: var(--red); font-size: 0.75rem; font-weight: 700; }
+
+.email-input {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font: inherit;
+  color: var(--navy);
+  border: 1px solid var(--grey);
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.email-input::placeholder { color: var(--grey); }
+.email-input:focus { outline: none; border-color: var(--navy); }
+.email-input.input-error { border-color: var(--red); background-color: hsl(4, 100%, 95%); color: var(--red); }
+
+.subscribe-button,
+.dismiss-button {
+  width: 100%;
+  padding: 1rem 2rem;
+  font: inherit;
+  font-weight: 700;
+  color: white;
+  background: var(--navy);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.subscribe-button:hover,
+.dismiss-button:hover,
+.subscribe-button:focus-visible,
+.dismiss-button:focus-visible {
+  background: var(--gradient);
+  box-shadow: 0 1rem 2rem hsla(4, 100%, 67%, 0.5);
+  outline: none;
+}
+
+/* ---------- Success message ---------- */
+.success-message { display: flex; flex-direction: column; min-height: 100vh; padding: 6rem 1.5rem 1.5rem; }
+.success-icon { width: 3.5rem; margin-bottom: 2rem; }
+.success-title { font-size: 2.5rem; font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem; }
+.success-description { line-height: 1.5; }
+.email-address { font-weight: 700; }
+.dismiss-button { margin-top: auto; }
+
+/* ---------- Footer ---------- */
+.attribution { font-size: 0.6875rem; text-align: center; padding: 1rem; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+/* ---------- Desktop ---------- */
+@media (min-width: 768px) {
+  body { background-color: var(--slate); }
+
+  .card {
+    flex-direction: row-reverse;
+    align-items: stretch;
+    gap: 2rem;
+    margin: auto;
+    width: min(58rem, 92%);
+    padding: 1.5rem;
+    background: white;
+    border-radius: 2.25rem;
+    box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.25);
+  }
+  .card picture { flex: 1 1 50%; }
+  .hero-image { height: 100%; object-fit: cover; border-radius: 1rem; }
+  .signup-section { flex: 1 1 50%; align-self: center; padding: 1rem 1rem 1rem 2.5rem; }
+  .form-title { font-size: 3.5rem; }
+
+  .success-message {
+    margin: auto;
+    min-height: 0;
+    width: min(31.5rem, 92%);
+    padding: 3rem;
+    background: white;
+    border-radius: 2rem;
+    box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.25);
+  }
+  .success-icon { width: 4rem; }
+  .success-title { font-size: 3.5rem; }
+  .dismiss-button { margin-top: 2.5rem; }
+
+  .attribution { color: white; }
+  .attribution a { color: hsl(0, 0%, 85%); }
+}
